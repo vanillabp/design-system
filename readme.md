@@ -180,6 +180,13 @@ the source.
 SVGs, all vendored into `assets/icons/`: `github.svg`, `mail.svg` and
 `scroll-top.svg`. Use them directly.
 
+**One brand icon: `youtube.svg`.** Tabler's `brand-youtube`, filled variant (MIT,
+licence in `assets/icons/LICENSE-tabler`), split into its two shapes so the play
+triangle is white instead of a hole showing the page. It stays in YouTube red
+`#FF0000` on purpose: it marks the link to the explainer videos and should catch
+the eye. Show it right of the link text, never in brown or gold — recolouring a
+third-party mark is what this system avoids with the Camunda logos too.
+
 **For anything else, `DESIGN.md` §7 names the set: Lucide (ISC) or Tabler (MIT),
 one set only, never mixed, at 1.5px stroke** to match the BPMN markers. No
 binaries for either were present in the sources, so nothing was vendored — pull
@@ -199,7 +206,8 @@ contains a single one.
 are trademarks of Camunda Services GmbH, reproduced nominatively. Camunda
 publishes brand guidelines governing size, clear space and recolouring — review
 them, and never restyle the marks. The Phactum logo is used with the owner's
-permission. *Not legal advice.*
+permission. The YouTube icon follows the same rule: its own red and white, as
+YouTube publishes it. *Not legal advice.*
 
 ---
 

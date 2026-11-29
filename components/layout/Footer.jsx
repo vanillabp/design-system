@@ -29,7 +29,10 @@ export function Footer({ columns = [], note, logoBase = "assets/logo", style, ..
                 <ul style={{ display: "grid", gap: "var(--space-2)", listStyle: "none", margin: 0, padding: 0 }}>
                   {col.links.map((l) => (
                     <li key={l.label}>
-                      <a href={l.href} style={{ fontSize: "var(--text-small)", color: "var(--text-color)", textDecoration: "none" }}>{l.label}</a>
+                      <a href={l.href} style={{
+                        fontSize: "var(--text-small)", color: "var(--text-color)", textDecoration: "none",
+                        display: "inline-flex", alignItems: "center", gap: "var(--space-2)",
+                      }}>{l.label}{l.icon}</a>
                     </li>
                   ))}
                 </ul>

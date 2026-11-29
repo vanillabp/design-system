@@ -1,6 +1,13 @@
 import * as React from "react";
 
-export interface FooterColumn { title: string; links: { label: string; href: string }[] }
+export interface FooterLink {
+  label: string;
+  href: string;
+  /** Mark shown right of the label, e.g. a brand icon which makes the link stand out. */
+  icon?: React.ReactNode;
+}
+
+export interface FooterColumn { title: string; links: FooterLink[] }
 
 /** The site footer on `--bg-subtle`: compact lockup and strapline left, link columns right. */
 export interface FooterProps extends React.HTMLAttributes<HTMLElement> {
